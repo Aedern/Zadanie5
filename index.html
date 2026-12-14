@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 5 Калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div id="calculator">
+        <h1>Калькулятор</h1>
+        <form>
+            <div>
+                <label>Выберите товар</label>
+                <select id="product" name="product">
+                    <option value="150">Бананчик = 150 руб.</option>
+                    <option value="30 001">Телефон = 30 001 руб.</option>
+                    <option value="2000">лампа = 2000 руб.</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Количество товара</label>
+                <input type="text" id="amount" name="amount" placeholder="Введите Количество">
+            </div>
+
+            <button type="button" id="calculate-btn">Рассчитать стоимость</button>
+        </form>
+    </div>
+
+    <div id="result"></div>
+</body>
+</html>
